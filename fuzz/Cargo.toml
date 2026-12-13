@@ -11,7 +11,7 @@ cargo-fuzz = true
 jsonpath-rust = "0.3.5"
 libfuzzer-sys = "0.4.7"
 serde_json_bytes = { path = "..", features = ["preserve_order"] }
-serde_json = { version = "1.0.117", features = ["preserve_order"] }
+serde_json = { version = "1.0.157", features = ["preserve_order"] }
 lazy_static = "1.4.0"
  
 [[bin]]
